@@ -1,6 +1,6 @@
 # Feature Scaling and Splitting in Machine Learning
 
-## 📌 Project Overview
+## Project Overview
 
 Feature Scaling and Feature Splitting are important data preprocessing techniques used to prepare datasets for Machine Learning.
 
@@ -15,7 +15,7 @@ These steps help establish a structured foundation for building Machine Learning
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the importance of feature scaling in Machine Learning.
 - Learn how to separate input features (X) and target variables (y).
@@ -26,7 +26,7 @@ These steps help establish a structured foundation for building Machine Learning
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 **Dataset:** `Titanic-Dataset.csv`
 
@@ -53,7 +53,7 @@ Examples of available columns include:
 
 ---
 
-## 📖 Concepts Covered
+## Concepts Covered
 
 ### 1. Feature Splitting
 
@@ -148,7 +148,7 @@ This technique is useful when a model benefits from features having a fixed nume
 
 ---
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 The project focuses on the following preprocessing stages:
 
@@ -179,7 +179,7 @@ The project focuses on the following preprocessing stages:
 
 ---
 
-## 🔄 Standardization vs Normalization
+## Standardization vs Normalization
 
 | Aspect | Standardization | Normalization |
 |---|---|---|
@@ -193,7 +193,7 @@ The choice of scaling technique depends on the dataset, feature distributions, a
 
 ---
 
-## ⚠️ Important: Avoiding Data Leakage
+## Important: Avoiding Data Leakage
 
 When a dataset is divided into training and testing subsets, the scaler should be fitted only on the training data.
 
@@ -212,7 +212,7 @@ This ensures that information from the test dataset is not used to calculate the
 
 ---
 
-## 🔍 Key Observations and Learnings
+## Key Observations and Learnings
 
 - Feature splitting separates model inputs from the target variable.
 - Feature scaling helps bring numerical features to comparable scales.
@@ -225,7 +225,7 @@ This ensures that information from the test dataset is not used to calculate the
 
 ---
 
-## 🛠️ Technologies and Libraries Used
+## Technologies and Libraries Used
 
 - **Python** – Programming language.
 - **Pandas** – Dataset loading and manipulation.
@@ -235,7 +235,7 @@ This ensures that information from the test dataset is not used to calculate the
 
 ---
 
-## 💻 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -273,7 +273,7 @@ Make sure `Titanic-Dataset.csv` is available at the file path specified in the c
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 Possible extensions to this project include:
 
@@ -286,7 +286,7 @@ Possible extensions to this project include:
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
 Feature Scaling and Feature Splitting are fundamental steps in Machine Learning preprocessing.
 
