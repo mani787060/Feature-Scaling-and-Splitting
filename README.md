@@ -293,9 +293,3 @@ Feature Scaling and Feature Splitting are fundamental steps in Machine Learning 
 Separating independent features from the target variable creates a structured dataset for supervised learning, while scaling helps numerical features work on comparable scales.
 
 Understanding these concepts is essential for building reliable Machine Learning workflows and preparing data for effective model training.
-
----
-
-**Author:** Mani Ratan
-
-**GitHub Repository:** https://github.com/mani787060/Feature-Scaling-and-Splitting
